@@ -1,0 +1,16 @@
+{
+  "name": "haven-survey-assistant",
+  "version": "0.1.0",
+  "description": "Multi-server Discord bot for Haven lookups, glyph tools, and DOS-style NMS survey formatting.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
